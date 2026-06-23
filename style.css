@@ -1,0 +1,110 @@
+/* Configurações Gerais */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #009c3b; /* Verde da bandeira */
+    color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* Cabeçalho */
+header {
+    background-color: #ffdf00; /* Amarelo da bandeira */
+    color: #002776; /* Azul da bandeira */
+    text-align: center;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.5rem;
+}
+
+/* Container Principal */
+.container {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+/* Card do Placar */
+.card-jogo {
+    background-color: #ffffff;
+    color: #333333;
+    border-radius: 15px;
+    padding: 30px;
+    width: 100%;
+    max-width: 500px;
+    text-align: center;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+    border: 5px solid #ffdf00;
+}
+
+.card-jogo h2 {
+    color: #002776;
+    margin-top: 0;
+}
+
+/* Estrutura do Placar */
+.placar {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin: 30px 0;
+}
+
+.time {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.bandeira {
+    font-size: 3.5rem;
+}
+
+.time h3 {
+    margin: 10px 0 0 0;
+    font-size: 1.2rem;
+}
+
+.gols {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.score {
+    font-size: 3rem;
+    font-weight: bold;
+    background-color: #009c3b;
+    color: white;
+    padding: 5px 15px;
+    border-radius: 8px;
+}
+
+.vs {
+    font-weight: bold;
+    color: #888;
+}
+
+.status {
+    font-weight: bold;
+    color: #009c3b;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Rodapé */
+footer {
+    text-align: center;
+    padding: 15px;
+    background-color: #002776;
+    font-size: 0.9rem;
+}
